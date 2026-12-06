@@ -1,6 +1,6 @@
 /**
  * Drives a real headless Chromium over the DevTools protocol, for the
- * verify-* scripts and the tools in Instructions/tools. Each launch gets its
+ * verify-* scripts and the tools in scripts/content-tools. Each launch gets its
  * own profile directory (a shared one can hand off to a desktop Chromium
  * and hang), removed again by close().
  *
