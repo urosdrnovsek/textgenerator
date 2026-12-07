@@ -7,6 +7,12 @@ summarizes what shipped and what was verified; the commit messages in
 
 ## Unreleased
 
+- New theme **Fairy tales** (`fairy_tales`; sl Pravljice, en Fairy tales, de Märchen,
+  fr Contes, es Cuentos de hadas, ro Basme, sk Rozprávky, hr Bajke): 30 new
+  stories with animals, gnomes and magical beings, six per level, in all eight
+  languages, each with a new picture. Slovene read and approved by the owner.
+  Spanish "Stories" is now "Historias" so it doesn't clash with "Cuentos de hadas".
+
 ## 0.10.0-rc.6 — 2026-09-30 (texts read as a teacher would)
 
 The rc.5 app with 232 texts corrected in all eight languages, after a

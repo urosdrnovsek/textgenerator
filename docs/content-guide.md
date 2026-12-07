@@ -20,8 +20,8 @@ One file per language in `content/`, named by its code (`sl.json`,
 }
 ```
 
-The app offers five themes (`stories`, `animal_facts`, `around_the_world`,
-`amazing_science`, `nature_seasons`) and five levels. **Every theme × level
+The app offers six themes (`stories`, `animal_facts`, `around_the_world`,
+`amazing_science`, `nature_seasons`, `fairy_tales`) and five levels. **Every theme × level
 cell has at least two entries** (a unit test holds every pack to it), so a
 teacher always has a choice and a class doesn't get the same text twice.
 An empty cell is what a teacher would see as "No texts for this

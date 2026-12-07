@@ -11,7 +11,7 @@ LANGS = ['sl', 'en', 'de', 'fr', 'es', 'ro', 'sk', 'hr']
 BANDS = [(20, 40), (40, 70), (70, 110), (110, 160), (160, 220)]
 NAMES = {'sl': 'Slovene', 'en': 'English', 'de': 'German', 'fr': 'French', 'es': 'Spanish',
          'ro': 'Romanian', 'sk': 'Slovak', 'hr': 'Croatian'}
-DATE = '2026-12-06'
+DATE = '2026-12-07'
 
 
 def review(lang):

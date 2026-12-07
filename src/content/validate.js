@@ -13,7 +13,8 @@ const KNOWN_THEMES = new Set([
   'animal_facts',
   'around_the_world',
   'amazing_science',
-  'nature_seasons'
+  'nature_seasons',
+  'fairy_tales'
 ]);
 const KNOWN_REVIEW_STATUSES = new Set(['draft', 'reviewed', 'rejected']);
 const KNOWN_IMAGE_ACCURACIES = new Set(['verified', 'plausible', 'mismatch']);

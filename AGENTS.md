@@ -1,0 +1,44 @@
+# Instructions for Codex
+
+In this repository **Codex only makes pictures**. Claude writes the texts
+and the picture prompts; the project owner approves everything.
+
+## Current job: 30 new story pictures
+
+Everything is in `art/new-stories/`:
+
+- `prompts/NN-<id>.md`: one self-contained prompt per picture (style,
+  style-reference images, scene, hidden detail, light, rules).
+- `status.md`: the progress table.
+- `images/`: where the finished pictures go.
+
+## What you do
+
+1. Open `art/new-stories/status.md` and take the rows marked `todo`, in
+   order.
+2. **Make `01` first and stop.** The owner checks that it matches the
+   app's style before you go on. Continue when `01` is `approved` (or
+   redo it if it says `redo: …`).
+3. For each picture, use its prompt file **exactly as written**. Give the
+   image tool the four style-reference images the prompt lists
+   (`assets/images/…`) as **style references only**: copy the painting
+   style, not the content.
+4. Save the picture as `art/new-stories/images/<id>.png` (the path is at
+   the top of each prompt). Square, 1:1, native resolution (1024×1024 is
+   ideal). Don't downscale or convert. The owner makes the 512×512 JPEGs
+   later.
+5. Set the row in `status.md` to `generated`. In "Notes", write the tool
+   and model you used and anything you changed or could not do.
+6. On `redo: <reason>`, make that picture again with the reason in mind,
+   overwrite the file and set the row to `generated` again.
+
+## Rules
+
+- No text, letters, numbers or signatures in any picture.
+- If a prompt can't be followed (a tool limit or refusal), write that in
+  "Notes" and leave the prompt as it is. Claude will fix it.
+- **Never edit** the prompt files, `make_prompts.py`, or anything outside
+  `art/new-stories/images/` and `art/new-stories/status.md`. Don't touch
+  `assets/`, `content/`, `src/` or the manifest.
+- Only the owner marks anything `approved`.
+- Don't commit or push. The owner commits.

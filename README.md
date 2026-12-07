@@ -8,7 +8,7 @@ or an editable Word (`.docx`) file. It runs entirely offline — open
 `index.html`; no server, no install, no internet connection at any point.
 
 Eight languages (Slovene, English, German, French, Spanish, Romanian,
-Slovak, Croatian), five themes, five difficulty levels; English has three
+Slovak, Croatian), six themes, five difficulty levels; English has three
 to eight texts for every theme and level (118 entries), Slovene three to
 seven (100), French, German, Spanish, Romanian, Slovak and Croatian two
 to six (75 each) — 668 texts in all,

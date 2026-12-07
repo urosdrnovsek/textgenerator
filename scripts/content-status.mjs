@@ -24,7 +24,7 @@ import { validatePack } from '../src/content/validate.js';
 import { LANGUAGE_CODES } from '../src/languages.js';
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
-const THEMES = ['stories', 'animal_facts', 'around_the_world', 'amazing_science', 'nature_seasons'];
+const THEMES = ['stories', 'animal_facts', 'around_the_world', 'amazing_science', 'nature_seasons', 'fairy_tales'];
 const LEVELS = [1, 2, 3, 4, 5];
 
 /**

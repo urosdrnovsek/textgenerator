@@ -17,3 +17,7 @@ Instructions/
 .DS_Store
 *.swp
 __pycache__/
+
+# Full-size originals of generated pictures (~86 MB); the app uses the
+# 512 px JPEGs in assets/images/.
+art/new-stories/images/
