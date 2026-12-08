@@ -16,6 +16,8 @@ summarizes what shipped and what was verified; the commit messages in
   quirks, such as a sloth, a hermit crab and a fennec, and magical beings such as
   a yeti, a water man and the tooth mouse), six per level, in all eight languages.
   Slovene read, corrected and approved by the owner.
+- "Sivi flamingček" (level 3) rewritten in all eight languages: the lesson about
+  food is gone; a grey patch in a pink lake carries the story instead.
 
 ## 0.10.0-rc.6 — 2026-09-30 (texts read as a teacher would)
 
