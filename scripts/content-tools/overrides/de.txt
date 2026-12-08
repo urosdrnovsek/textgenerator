@@ -147,3 +147,5 @@ Tau|send|eins
 muss|te
 pass|te
 kopf|über
+Kuh|glo|cke
+Mor|gen|grau|en
