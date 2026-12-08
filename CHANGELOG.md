@@ -18,6 +18,10 @@ summarizes what shipped and what was verified; the commit messages in
   Slovene read, corrected and approved by the owner.
 - "Sivi flamingček" (level 3) rewritten in all eight languages: the lesson about
   food is gone; a grey patch in a pink lake carries the story instead.
+- Fairy tales, third batch: 5 level-5 stories with pictures (a gnome who paints
+  autumn, a blue tit stealing cream, Grandma Winter, the fern seed, a gnome who
+  catches echoes), in all eight languages. Written story first, the picture
+  drawn to the story's key moment. Slovene and pictures approved by the owner.
 
 ## 0.10.0-rc.6 — 2026-09-30 (texts read as a teacher would)
 

@@ -21,9 +21,9 @@ only from `art/new-stories-3/`.
 
 1. Open `art/new-stories-3/status.md` and take the rows marked `todo`, in
    order.
-2. **Make `01` first and stop.** The owner checks that it matches the
-   app's style before you go on. Continue when `01` is `approved` (or
-   redo it if it says `redo: …`).
+2. **Make all five pictures in one go, without stopping** to ask or to
+   show any of them. The owner looks at all of them together at the end
+   and marks each one `approved` or `redo: …`.
 3. For each picture, use its prompt file **exactly as written**. Give the
    image tool the four style-reference images the prompt lists
    (`assets/images/…`) as **style references only**: copy the painting
@@ -34,7 +34,9 @@ only from `art/new-stories-3/`.
    later.
 5. Set the row in `status.md` to `generated`. In "Notes", write the tool
    and model you used and anything you changed or could not do.
-6. On `redo: <reason>`, make that picture again with the reason in mind,
+6. When all five rows are `generated`, stop and report that the batch is
+   ready for review.
+7. On `redo: <reason>`, make that picture again with the reason in mind,
    overwrite the file and set the row to `generated` again.
 
 ## Rules

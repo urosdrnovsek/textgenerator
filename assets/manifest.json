@@ -3174,6 +3174,56 @@
       "license": "AI generated",
       "source": "Generated with the help of AI",
       "attribution": "Uros Drnovsek"
+    },
+    {
+      "id": "skrat_jesen",
+      "mime": "image/jpeg",
+      "path": "assets/images/skrat_jesen.jpg",
+      "width": 512,
+      "height": 512,
+      "license": "AI generated",
+      "source": "Generated with the help of AI",
+      "attribution": "Uros Drnovsek"
+    },
+    {
+      "id": "sinicka_smetana",
+      "mime": "image/jpeg",
+      "path": "assets/images/sinicka_smetana.jpg",
+      "width": 512,
+      "height": 512,
+      "license": "AI generated",
+      "source": "Generated with the help of AI",
+      "attribution": "Uros Drnovsek"
+    },
+    {
+      "id": "babica_zima",
+      "mime": "image/jpeg",
+      "path": "assets/images/babica_zima.jpg",
+      "width": 512,
+      "height": 512,
+      "license": "AI generated",
+      "source": "Generated with the help of AI",
+      "attribution": "Uros Drnovsek"
+    },
+    {
+      "id": "praprotno_seme",
+      "mime": "image/jpeg",
+      "path": "assets/images/praprotno_seme.jpg",
+      "width": 512,
+      "height": 512,
+      "license": "AI generated",
+      "source": "Generated with the help of AI",
+      "attribution": "Uros Drnovsek"
+    },
+    {
+      "id": "skrat_odmev",
+      "mime": "image/jpeg",
+      "path": "assets/images/skrat_odmev.jpg",
+      "width": 512,
+      "height": 512,
+      "license": "AI generated",
+      "source": "Generated with the help of AI",
+      "attribution": "Uros Drnovsek"
     }
   ]
 }

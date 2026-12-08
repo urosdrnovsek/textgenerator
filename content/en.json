@@ -4970,6 +4970,96 @@
         "syllablesReviewed": true,
         "imageAccuracy": "verified"
       }
+    },
+    {
+      "id": "fairy_tales_autumn_gnome_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "The Gnome Who Paints Autumn",
+      "body": "Every autumn, when dew hangs on the spider webs, Bristle the gnome opens his three pots of paint: red, yellow and brown. Then he paints the forest, leaf by leaf. The maple red, the beech brown, and the oak last, because the oak is always last. Long ago, when squirrels were as grey as mice, a little squirrel followed the gnome all day. “What’s in the brown pot?” “Paint.” “Is it sweet?” “No.” “Is it soft?” “No!” “Can I taste it?” “No and no!” When the gnome climbed the maple, the squirrel peeked into the pot. She leaned in a little. And a little more. Splosh! Out popped a completely brown squirrel. Brown nose, brown paws, brown tail. She dripped like a leaky roof. The gnome groaned. There wasn’t a drop of brown left, and the birches were still green. What now? The gnome looked at the yellow pot. Then at the birches. Then at the pot. And he painted them yellow. That’s why birches turn yellow in autumn. And that’s why squirrels are brown. But every autumn, that first one still follows him and asks, “What’s in the yellow pot?”",
+      "syllable_body": "Ev|ery au|tumn, when dew hangs on the spi|der webs, Bris|tle the gnome o|pens his three pots of paint: red, yel|low and brown. Then he paints the for|est, leaf by leaf. The ma|ple red, the beech brown, and the oak last, be|cause the oak is al|ways last. Long a|go, when squir|rels were as grey as mice, a lit|tle squir|rel fol|lowed the gnome all day. “What’s in the brown pot?” “Paint.” “Is it sweet?” “No.” “Is it soft?” “No!” “Can I taste it?” “No and no!” When the gnome climbed the ma|ple, the squir|rel peeked in|to the pot. She leaned in a lit|tle. And a lit|tle more. Splosh! Out popped a com|plete|ly brown squir|rel. Brown nose, brown paws, brown tail. She dripped like a leak|y roof. The gnome groaned. There wasn’t a drop of brown left, and the birch|es were still green. What now? The gnome looked at the yel|low pot. Then at the birch|es. Then at the pot. And he paint|ed them yel|low. That’s why birch|es turn yel|low in au|tumn. And that’s why squir|rels are brown. But ev|ery au|tumn, that first one still fol|lows him and asks, “What’s in the yel|low pot?”",
+      "imageId": "skrat_jesen",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_cream_thief_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Who Drinks the Cream?",
+      "body": "Every morning in the gnome village, a bottle of milk stood outside each door. Under its gold cap was a thick layer of cream. One morning Pip the gnome picked up his bottle and froze. There was a hole in the cap. The cream was gone. “A thief!” he shouted, and pulled out a magnifying glass. “Whoever drank the cream has a white moustache.” First he looked at the cat. The cat had grey whiskers. Then the dog. The dog had brown whiskers and an innocent look. Then Grandpa Bert. Grandpa Bert had a white moustache. And a white beard. And white eyebrows. He had always looked like that. That night Pip waited behind the door. At dawn a blue tit landed on the bottle. Peck, peck, peck! She pecked through the gold cap and dipped her beak into the cream. When she lifted it, she had a white moustache. “Aha!” shouted Pip. The blue tit just winked. The next morning Pip put a thimble of cream next to the bottle. The gold cap was untouched. The thimble was empty. But on the fence sat seven blue tits. And they all had white moustaches.",
+      "syllable_body": "Ev|ery morn|ing in the gnome vil|lage, a bot|tle of milk stood out|side each door. Un|der its gold cap was a thick lay|er of cream. One morn|ing Pip the gnome picked up his bot|tle and froze. There was a hole in the cap. The cream was gone. “A thief!” he shout|ed, and pulled out a mag|ni|fy|ing glass. “Who|ev|er drank the cream has a white mous|tache.” First he looked at the cat. The cat had grey whis|kers. Then the dog. The dog had brown whis|kers and an in|no|cent look. Then Grand|pa Bert. Grand|pa Bert had a white mous|tache. And a white beard. And white eye|brows. He had al|ways looked like that. That night Pip wait|ed be|hind the door. At dawn a blue tit land|ed on the bot|tle. Peck, peck, peck! She pecked through the gold cap and dipped her beak in|to the cream. When she lift|ed it, she had a white mous|tache. “A|ha!” shout|ed Pip. The blue tit just winked. The next morn|ing Pip put a thim|ble of cream next to the bot|tle. The gold cap was un|touched. The thim|ble was emp|ty. But on the fence sat sev|en blue tits. And they all had white mous|tach|es.",
+      "imageId": "sinicka_smetana",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_grandma_winter_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Grandma Winter",
+      "body": "It was the end of March, but Grandma Winter still sat on the hill, knitting snowflakes with icicle needles and shaking them over the valley. The snowdrops were stuck under the snow, and the birds shivered. The bear roared so loudly the hill shook. Winter went on knitting. An icicle grew on the bear’s nose. The woodpecker drummed right by her ear. Rat-a-tat-tat! Winter just straightened her headscarf. The rooster crowed his loudest. Winter yawned, and out flew a cloud of snowflakes. The rooster froze, white as a statue. Then a mouse peeps out of a hole with a steaming cup. “Grandma,” she says, “are you cold?” Winter stops, her needles in the air. Nobody has ever asked her that. She takes the cup and sips. Warmth runs down her throat, into her chest, into her icy fingers. And Grandma Winter begins to smile and to drip. Drip. Drip, drip. By evening, she was only a little white cloud. “Thanks for the tea,” it whispered. “See you in November.” In the morning, an empty cup stood on the hill. And in it, a snowdrop was blooming.",
+      "syllable_body": "It was the end of March, but Grand|ma Win|ter still sat on the hill, knit|ting snow|flakes with i|ci|cle need|les and shak|ing them o|ver the val|ley. The snow|drops were stuck un|der the snow, and the birds shiv|ered. The bear roared so loud|ly the hill shook. Win|ter went on knit|ting. An i|ci|cle grew on the bear’s nose. The wood|peck|er drummed right by her ear. Rat-a-tat-tat! Win|ter just straight|en|ed her head|scarf. The roost|er crowed his loud|est. Win|ter yawned, and out flew a cloud of snow|flakes. The roost|er froze, white as a stat|ue. Then a mouse peeps out of a hole with a steam|ing cup. “Grand|ma,” she says, “are you cold?” Win|ter stops, her need|les in the air. No|bod|y has ev|er asked her that. She takes the cup and sips. Warmth runs down her throat, in|to her chest, in|to her i|cy fin|gers. And Grand|ma Win|ter be|gins to smile and to drip. Drip. Drip, drip. By eve|ning, she was on|ly a lit|tle white cloud. “Thanks for the tea,” it whis|pered. “See you in No|vem|ber.” In the morn|ing, an emp|ty cup stood on the hill. And in it, a snow|drop was bloom|ing.",
+      "imageId": "babica_zima",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_fern_seed_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "The Fern Seed",
+      "body": "On Midsummer Night the fern drops its seed, and whoever gets one in their shoe understands the animals. So Grandma said. At midnight, Goldie the gnome girl crept among the ferns. She saw nothing, yawned and turned for home. Then something tickled inside her shoe. And all at once she could hear. “My nut’s fallen down a hole again,” grumbled the squirrel. “Ribbit, tell it again!” giggled the frogs. “Flies, nothing but flies,” sighed the cow. The cat on the fence whispered, “Tomorrow I’ll steal a sausage.” Goldie laughed so hard she sat down in the moss. Then she came to a farm. An old dog lay by the door. He was watching the window of a sleeping boy and murmuring softly, “Good night. Good night. I’ll look after you.” Goldie stood by the fence for a long time. By dawn the seed was rubbing her foot sore. She shook out her shoe, and a tiny golden grain vanished in the grass. Now she couldn’t understand the squirrel or the frogs. But when she passed the farm, the old dog wagged his tail at her. That she understood without any seed at all.",
+      "syllable_body": "On Mid|sum|mer Night the fern drops its seed, and who|ev|er gets one in their shoe un|der|stands the an|i|mals. So Grand|ma said. At mid|night, Gold|ie the gnome girl crept a|mong the ferns. She saw noth|ing, yawned and turned for home. Then some|thing tick|led in|side her shoe. And all at once she could hear. “My nut’s fall|en down a hole a|gain,” grum|bled the squir|rel. “Rib|bit, tell it a|gain!” gig|gled the frogs. “Flies, noth|ing but flies,” sighed the cow. The cat on the fence whis|pered, “To|mor|row I’ll steal a sau|sage.” Gold|ie laughed so hard she sat down in the moss. Then she came to a farm. An old dog lay by the door. He was watch|ing the win|dow of a sleep|ing boy and mur|mur|ing soft|ly, “Good night. Good night. I’ll look af|ter you.” Gold|ie stood by the fence for a long time. By dawn the seed was rub|bing her foot sore. She shook out her shoe, and a ti|ny gold|en grain van|ished in the grass. Now she couldn’t un|der|stand the squir|rel or the frogs. But when she passed the farm, the old dog wagged his tail at her. That she un|der|stood with|out an|y seed at all.",
+      "imageId": "praprotno_seme",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_echo_gnome_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "The Gnome Who Catches Echoes",
+      "body": "High in the mountains, where the spruce trees stop, lives a grey-bearded gnome. His cave is full of empty jars. When someone in the valley shouts, the gnome catches the voice in a jar. He shuts it, gives it a little shake and opens it again. And the voice goes back down: “Hey… hey… hey!” That’s why an echo is always a little late. But the loveliest voices he keeps. On his shelf he has a cuckoo from May, a cowbell from August and the laughter of two girls rolling in the hay. In winter, nobody comes up here. The snow falls without a sound. Then the gnome opens a jar. Just a little, for one single “cuckoo”. Then he quickly shuts it, to save some for tomorrow. But that year the winter was very long. The jars emptied, one after another. Only the laughter was left. The gnome looked at it for a long time. Then he opened the lid wide. The laughter rolled over the rocks, over the snowy roofs, down into the valley. People looked up. “Who’s laughing?” Nobody knew. So everybody laughed. And by spring the gnome had a full jar again.",
+      "syllable_body": "High in the moun|tains, where the spruce trees stop, lives a grey-bear|ded gnome. His cave is full of emp|ty jars. When some|one in the val|ley shouts, the gnome catch|es the voice in a jar. He shuts it, gives it a lit|tle shake and o|pens it a|gain. And the voice goes back down: “Hey… hey… hey!” That’s why an ech|o is al|ways a lit|tle late. But the love|li|est voic|es he keeps. On his shelf he has a cuck|oo from May, a cow|bell from Au|gust and the laugh|ter of two girls rol|ling in the hay. In win|ter, no|bod|y comes up here. The snow falls with|out a sound. Then the gnome o|pens a jar. Just a lit|tle, for one sin|gle “cuck|oo”. Then he quick|ly shuts it, to save some for to|mor|row. But that year the win|ter was ver|y long. The jars emp|tied, one af|ter an|oth|er. On|ly the laugh|ter was left. The gnome looked at it for a long time. Then he o|pened the lid wide. The laugh|ter rolled o|ver the rocks, o|ver the snow|y roofs, down in|to the val|ley. Peo|ple looked up. “Who’s laugh|ing?” No|bod|y knew. So ev|er|y|bod|y laughed. And by spring the gnome had a full jar a|gain.",
+      "imageId": "skrat_odmev",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
     }
   ]
 }

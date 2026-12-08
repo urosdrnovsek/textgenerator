@@ -4196,6 +4196,96 @@
         "syllablesReviewed": true,
         "imageAccuracy": "verified"
       }
+    },
+    {
+      "id": "fairy_tales_gnomo_otono_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "El gnomo que pinta el otoño",
+      "body": "Cada otoño, cuando las telarañas amanecen llenas de rocío, el gnomo Pincel abre sus tres botes de pintura: rojo, amarillo y marrón. Luego pinta el bosque, hoja por hoja. El arce de rojo, el haya de marrón y el roble al final, porque el roble siempre es el último. Hace mucho, cuando las ardillas eran grises como ratones, una ardillita lo seguía todo el día. «¿Qué hay en el bote marrón?» «Pintura.» «¿Es dulce?» «No.» «¿Es blandita?» «¡No!» «¿Puedo probarla?» «¡No y no!» Cuando el gnomo se subió al arce, la ardilla se asomó al bote. Se inclinó un poco. Y otro poco. ¡Chof! Salió toda marrón. Nariz marrón, patitas marrones, cola marrón. Chorreaba como un paraguas. El gnomo gimió. No quedaba nada de marrón, y los abedules seguían verdes. ¿Y ahora qué? El gnomo miró el bote amarillo. Luego los abedules. Luego otra vez el bote. Y los pintó de amarillo. Por eso los abedules se ponen amarillos en otoño. Y por eso las ardillas son marrones. Pero aquella ardilla aún sigue al gnomo cada otoño y le pregunta: «¿Y qué hay en el bote amarillo?»",
+      "syllable_body": "Ca|da o|to|ño, cuan|do las te|la|ra|ñas a|ma|ne|cen lle|nas de ro|cí|o, el gno|mo Pin|cel a|bre sus tres bo|tes de pin|tu|ra: ro|jo, a|ma|ri|llo y ma|rrón. Lue|go pin|ta el bos|que, ho|ja por ho|ja. El ar|ce de ro|jo, el ha|ya de ma|rrón y el ro|ble al fi|nal, por|que el ro|ble siem|pre es el úl|ti|mo. Ha|ce mu|cho, cuan|do las ar|di|llas e|ran gri|ses co|mo ra|to|nes, u|na ar|di|lli|ta lo se|guí|a to|do el dí|a. «¿Qué hay en el bo|te ma|rrón?» «Pin|tu|ra.» «¿Es dul|ce?» «No.» «¿Es blan|di|ta?» «¡No!» «¿Pue|do pro|bar|la?» «¡No y no!» Cuan|do el gno|mo se su|bió al ar|ce, la ar|di|lla se a|so|mó al bo|te. Se in|cli|nó un po|co. Y o|tro po|co. ¡Chof! Sa|lió to|da ma|rrón. Na|riz ma|rrón, pa|ti|tas ma|rro|nes, co|la ma|rrón. Cho|rre|a|ba co|mo un pa|ra|guas. El gno|mo gi|mió. No que|da|ba na|da de ma|rrón, y los a|be|du|les se|guí|an ver|des. ¿Y a|ho|ra qué? El gno|mo mi|ró el bo|te a|ma|ri|llo. Lue|go los a|be|du|les. Lue|go o|tra vez el bo|te. Y los pin|tó de a|ma|ri|llo. Por e|so los a|be|du|les se po|nen a|ma|ri|llos en o|to|ño. Y por e|so las ar|di|llas son ma|rro|nes. Pe|ro a|que|lla ar|di|lla a|ún si|gue al gno|mo ca|da o|to|ño y le pre|gun|ta: «¿Y qué hay en el bo|te a|ma|ri|llo?»",
+      "imageId": "skrat_jesen",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_pajarito_nata_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "¿Quién se bebe la nata?",
+      "body": "En el pueblo de los gnomos, cada mañana había una botella de leche delante de cada puerta, con un tapón dorado y una gruesa capa de nata. Una mañana, el gnomo Tito levantó su botella y se quedó helado. El tapón tenía un agujero. ¡La nata había desaparecido! «¡Un ladrón!», gritó, y sacó una lupa. «Quien se ha bebido la nata tiene bigote blanco.» Primero miró al gato. Bigotes grises. Luego al perro. Bigotes marrones y cara de inocente. Luego al abuelo Jacinto. El abuelo Jacinto tenía el bigote blanco. Y la barba blanca. Y las cejas blancas. Siempre había sido así. Aquella noche, Tito esperó detrás de la puerta. Al amanecer, un pajarito de cabeza azul se posó en la botella. ¡Toc, toc, toc! Picoteó el tapón y metió el pico en la nata. Cuando lo levantó, tenía bigote blanco. «¡Ajá!», gritó Tito. El pajarito solo le guiñó un ojo. Al día siguiente, Tito puso junto a la botella un dedal lleno de nata. El tapón quedó intacto. El dedal, vacío. Pero en la valla había siete pajaritos de cabeza azul. Y todos tenían bigote blanco.",
+      "syllable_body": "En el pue|blo de los gno|mos, ca|da ma|ña|na ha|bí|a u|na bo|te|lla de le|che de|lan|te de ca|da puer|ta, con un ta|pón do|ra|do y u|na grue|sa ca|pa de na|ta. U|na ma|ña|na, el gno|mo Ti|to le|van|tó su bo|te|lla y se que|dó he|la|do. El ta|pón te|ní|a un a|gu|je|ro. ¡La na|ta ha|bí|a de|sa|pa|re|ci|do! «¡Un la|drón!», gri|tó, y sa|có u|na lu|pa. «Quien se ha be|bi|do la na|ta tie|ne bi|go|te blan|co.» Pri|me|ro mi|ró al ga|to. Bi|go|tes gri|ses. Lue|go al pe|rro. Bi|go|tes ma|rro|nes y ca|ra de i|no|cen|te. Lue|go al a|bue|lo Ja|cin|to. El a|bue|lo Ja|cin|to te|ní|a el bi|go|te blan|co. Y la bar|ba blan|ca. Y las ce|jas blan|cas. Siem|pre ha|bí|a si|do a|sí. A|que|lla no|che, Ti|to es|pe|ró de|trás de la puer|ta. Al a|ma|ne|cer, un pa|ja|ri|to de ca|be|za a|zul se po|só en la bo|te|lla. ¡Toc, toc, toc! Pi|co|te|ó el ta|pón y me|tió el pi|co en la na|ta. Cuan|do lo le|van|tó, te|ní|a bi|go|te blan|co. «¡A|já!», gri|tó Ti|to. El pa|ja|ri|to so|lo le gui|ñó un o|jo. Al dí|a si|guien|te, Ti|to pu|so jun|to a la bo|te|lla un de|dal lle|no de na|ta. El ta|pón que|dó in|tac|to. El de|dal, va|cí|o. Pe|ro en la va|lla ha|bí|a sie|te pa|ja|ri|tos de ca|be|za a|zul. Y to|dos te|ní|an bi|go|te blan|co.",
+      "imageId": "sinicka_smetana",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_abuela_invierno_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "La abuela Invierno",
+      "body": "Eran ya finales de marzo, pero la abuela Invierno seguía sentada en la colina. Con agujas de hielo tejía copos y los sacudía sobre el valle. Las campanillas no podían salir de la nieve y los pájaros tiritaban. El oso rugió tan fuerte que tembló la colina. La abuela siguió tejiendo. Al oso le creció un carámbano en la nariz. El pájaro carpintero tamborileó junto a su oreja. ¡Trrrrr! La abuela solo se arregló el pañuelo. El gallo cantó a pleno pulmón. La abuela bostezó y le salió una nube de copos. El gallo se quedó blanco como una estatua. Entonces asoma un ratoncito con una taza humeante. «Abuela», dice, «¿tienes frío?» La abuela se queda quieta. Nadie se lo ha preguntado nunca. Toma la taza y da un sorbito. El calor le baja por la garganta, por el pecho, hasta los dedos helados. Y la abuela Invierno empieza a sonreír y a gotear. Plic. Plic, plic. Al anochecer, solo quedaba de ella una nubecita blanca. «Gracias por el té», susurró. «¡Hasta noviembre!» Por la mañana, en la colina había una taza vacía. Y en ella florecía una campanilla.",
+      "syllable_body": "E|ran ya fi|na|les de mar|zo, pe|ro la a|bue|la In|vier|no se|guí|a sen|ta|da en la co|li|na. Con a|gu|jas de hie|lo te|jí|a co|pos y los sa|cu|dí|a so|bre el va|lle. Las cam|pa|ni|llas no po|dí|an sa|lir de la nie|ve y los pá|ja|ros ti|ri|ta|ban. El o|so ru|gió tan fuer|te que tem|bló la co|li|na. La a|bue|la si|guió te|jien|do. Al o|so le cre|ció un ca|rám|ba|no en la na|riz. El pá|ja|ro car|pin|te|ro tam|bo|ri|le|ó jun|to a su o|re|ja. ¡Trrrrr! La a|bue|la so|lo se a|rre|gló el pa|ñue|lo. El ga|llo can|tó a ple|no pul|món. La a|bue|la bos|te|zó y le sa|lió u|na nu|be de co|pos. El ga|llo se que|dó blan|co co|mo u|na es|ta|tua. En|ton|ces a|so|ma un ra|ton|ci|to con u|na ta|za hu|me|an|te. «A|bue|la», di|ce, «¿tie|nes frí|o?» La a|bue|la se que|da quie|ta. Na|die se lo ha pre|gun|ta|do nun|ca. To|ma la ta|za y da un sor|bi|to. El ca|lor le ba|ja por la gar|gan|ta, por el pe|cho, has|ta los de|dos he|la|dos. Y la a|bue|la In|vier|no em|pie|za a son|re|ír y a go|te|ar. Plic. Plic, plic. Al a|no|che|cer, so|lo que|da|ba de e|lla u|na nu|be|ci|ta blan|ca. «Gra|cias por el té», su|su|rró. «¡Has|ta no|viem|bre!» Por la ma|ña|na, en la co|li|na ha|bí|a u|na ta|za va|cí|a. Y en e|lla flo|re|cí|a u|na cam|pa|ni|lla.",
+      "imageId": "babica_zima",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_semilla_helecho_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "La semilla de helecho",
+      "body": "La noche de San Juan, la más corta del año, el helecho suelta su semilla. Quien la recibe en el zapato entiende a los animales. Eso decía la abuela. A medianoche, la gnoma Dorita se coló entre los helechos. No vio nada. Bostezando, volvió a casa. Entonces algo le hizo cosquillas en el zapato. Y de pronto lo oyó todo. «Otra vez se me ha caído la avellana», refunfuñaba la ardilla. «¡Croac, cuéntalo otra vez!», se reían las ranas. «Moscas, siempre moscas», suspiraba la vaca. El gato de la valla susurraba: «Mañana robo una salchicha.» Dorita se rio tanto que acabó sentada en el musgo. Luego llegó a una granja. Ante la puerta había un perro viejo. Miraba la ventana de un niño dormido y murmuraba bajito: «Buenas noches. Buenas noches. Yo te cuido.» Dorita se quedó mucho rato junto a la valla. Al amanecer, ya le molestaba en el pie. Sacudió el zapato y un granito dorado se perdió en la hierba. Ya no entendía a la ardilla, ni a las ranas. Pero al pasar por la granja, el perro viejo le movió la cola. Eso lo entendió sin ninguna semilla.",
+      "syllable_body": "La no|che de San Juan, la más cor|ta del a|ño, el he|le|cho suel|ta su se|mi|lla. Quien la re|ci|be en el za|pa|to en|tien|de a los a|ni|ma|les. E|so de|cí|a la a|bue|la. A me|dia|no|che, la gno|ma Do|ri|ta se co|ló en|tre los he|le|chos. No vio na|da. Bos|te|zan|do, vol|vió a ca|sa. En|ton|ces al|go le hi|zo cos|qui|llas en el za|pa|to. Y de pron|to lo o|yó to|do. «O|tra vez se me ha ca|í|do la a|ve|lla|na», re|fun|fu|ña|ba la ar|di|lla. «¡Cro|ac, cuén|ta|lo o|tra vez!», se re|í|an las ra|nas. «Mos|cas, siem|pre mos|cas», sus|pi|ra|ba la va|ca. El ga|to de la va|lla su|su|rra|ba: «Ma|ña|na ro|bo u|na sal|chi|cha.» Do|ri|ta se rio tan|to que a|ca|bó sen|ta|da en el mus|go. Lue|go lle|gó a u|na gran|ja. An|te la puer|ta ha|bí|a un pe|rro vie|jo. Mi|ra|ba la ven|ta|na de un ni|ño dor|mi|do y mur|mu|ra|ba ba|ji|to: «Bue|nas no|ches. Bue|nas no|ches. Yo te cui|do.» Do|ri|ta se que|dó mu|cho ra|to jun|to a la va|lla. Al a|ma|ne|cer, ya le mo|les|ta|ba en el pie. Sa|cu|dió el za|pa|to y un gra|ni|to do|ra|do se per|dió en la hier|ba. Ya no en|ten|dí|a a la ar|di|lla, ni a las ra|nas. Pe|ro al pa|sar por la gran|ja, el pe|rro vie|jo le mo|vió la co|la. E|so lo en|ten|dió sin nin|gu|na se|mi|lla.",
+      "imageId": "praprotno_seme",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_gnomo_ecos_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "El gnomo que atrapa ecos",
+      "body": "En lo alto de las montañas, donde ya no crecen abetos, vive un gnomo de barba gris. Su cueva está llena de tarros vacíos. Cuando alguien grita en el valle, el gnomo atrapa la voz en un tarro. Lo cierra, lo agita un poquito y lo vuelve a abrir. Y la voz regresa al valle: «¡Hola… hola… hola!» Por eso el eco siempre llega un poco tarde. Pero las voces más bonitas se las guarda. En su estante tiene un cuco de mayo, un cencerro de agosto y la risa de dos niñas que rodaban por el heno. En invierno no sube nadie. La nieve cae sin ruido. Entonces el gnomo abre un tarro. Solo un poquito, para un único «cucú». Luego lo cierra deprisa, para que quede algo para mañana. Pero aquel año el invierno fue muy largo. Los tarros se fueron vaciando, uno tras otro. Solo quedaba la risa. El gnomo la miró mucho rato. Luego abrió la tapa del todo. La risa rodó por las rocas, por los tejados nevados, hasta el valle. La gente levantó la cabeza. «¿Quién se ríe?» Nadie lo sabía. Así que se rieron todos. Y para la primavera, el gnomo volvió a tener un tarro lleno.",
+      "syllable_body": "En lo al|to de las mon|ta|ñas, don|de ya no cre|cen a|be|tos, vi|ve un gno|mo de bar|ba gris. Su cue|va es|tá lle|na de ta|rros va|cí|os. Cuan|do al|guien gri|ta en el va|lle, el gno|mo a|tra|pa la voz en un ta|rro. Lo cie|rra, lo a|gi|ta un po|qui|to y lo vuel|ve a a|brir. Y la voz re|gre|sa al va|lle: «¡Ho|la… ho|la… ho|la!» Por e|so el e|co siem|pre lle|ga un po|co tar|de. Pe|ro las vo|ces más bo|ni|tas se las guar|da. En su es|tan|te tie|ne un cu|co de ma|yo, un cen|ce|rro de a|gos|to y la ri|sa de dos ni|ñas que ro|da|ban por el he|no. En in|vier|no no su|be na|die. La nie|ve ca|e sin rui|do. En|ton|ces el gno|mo a|bre un ta|rro. So|lo un po|qui|to, pa|ra un ú|ni|co «cu|cú». Lue|go lo cie|rra de|pri|sa, pa|ra que que|de al|go pa|ra ma|ña|na. Pe|ro a|quel a|ño el in|vier|no fue muy lar|go. Los ta|rros se fue|ron va|cian|do, u|no tras o|tro. So|lo que|da|ba la ri|sa. El gno|mo la mi|ró mu|cho ra|to. Lue|go a|brió la ta|pa del to|do. La ri|sa ro|dó por las ro|cas, por los te|ja|dos ne|va|dos, has|ta el va|lle. La gen|te le|van|tó la ca|be|za. «¿Quién se rí|e?» Na|die lo sa|bí|a. A|sí que se rie|ron to|dos. Y pa|ra la pri|ma|ve|ra, el gno|mo vol|vió a te|ner un ta|rro lle|no.",
+      "imageId": "skrat_odmev",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
     }
   ]
 }

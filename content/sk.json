@@ -4196,6 +4196,96 @@
         "syllablesReviewed": true,
         "imageAccuracy": "verified"
       }
+    },
+    {
+      "id": "fairy_tales_trpaslik_jesen_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Trpaslík, ktorý maľuje jeseň",
+      "body": "Každú jeseň, keď ráno visia pavučiny plné rosy, otvorí trpaslík Štetček svoje tri hrnčeky s farbou: červený, žltý a hnedý. Potom maľuje les, list za listom. Javor načerveno, buk nahnedo, dub nakoniec, lebo dub je vždy posledný. Kedysi dávno, keď boli veveričky ešte sivé ako myši, skákala za trpaslíkom celý deň malá veverička. „Čo je v hnedom hrnčeku?“ „Farba.“ „Je sladká?“ „Nie.“ „Je mäkká?“ „Nie!“ „Môžem ochutnať?“ „Nie a nie!“ Keď trpaslík vyliezol na javor, veverička nazrela do hnedého hrnčeka. Naklonila sa trošku. A ešte trošku. Čľup! Z hrnčeka vykukla celučká hnedá veverička. Hnedý nos, hnedé labky, hnedý chvost. Kvapkalo z nej ako zo strechy. Trpaslík zastonal. Hnedej farby nezostalo ani na jeden list a brezy boli ešte celé zelené. Čo teraz? Trpaslík sa pozrel na žltý hrnček. Potom na brezy. Potom znova na hrnček. A natrel ich nažlto, odspodu až po vrch. Preto sú brezy na jeseň žlté. A preto sú veveričky hnedé. Tá prvá však každú jeseň stále skáče za trpaslíkom a pýta sa: „A čo je v žltom hrnčeku?“",
+      "syllable_body": "Ka|ždú je|seň, keď rá|no vi|sia pa|vu|či|ny pl|né ro|sy, o|tvo|rí tr|pa|slík Štet|ček svo|je tri hrn|če|ky s far|bou: čer|ve|ný, žl|tý a hne|dý. Po|tom ma|ľu|je les, list za li|stom. Ja|vor na|čer|ve|no, buk na|hne|do, dub na|ko|niec, le|bo dub je vždy po|sle|dný. Ke|dy|si dá|vno, keď bo|li ve|ve|rič|ky e|šte si|vé a|ko my|ši, ská|ka|la za tr|pa|slí|kom ce|lý deň ma|lá ve|ve|rič|ka. „Čo je v hne|dom hrn|če|ku?“ „Far|ba.“ „Je slad|ká?“ „Nie.“ „Je mäk|ká?“ „Nie!“ „Mô|žem o|chut|nať?“ „Nie a nie!“ Keď tr|pa|slík vy|lie|zol na ja|vor, ve|ve|rič|ka na|zre|la do hne|dé|ho hrn|če|ka. Na|klo|ni|la sa tro|šku. A e|šte tro|šku. Čľup! Z hrn|če|ka vy|ku|kla ce|luč|ká hne|dá ve|ve|rič|ka. Hne|dý nos, hne|dé lab|ky, hne|dý chvost. Kvap|ka|lo z nej a|ko zo stre|chy. Tr|pa|slík za|sto|nal. Hne|dej far|by ne|zo|sta|lo a|ni na je|den list a bre|zy bo|li e|šte ce|lé ze|le|né. Čo te|raz? Tr|pa|slík sa po|zrel na žl|tý hrn|ček. Po|tom na bre|zy. Po|tom zno|va na hrn|ček. A na|trel ich na|žl|to, od|spo|du až po vrch. Pre|to sú bre|zy na je|seň žl|té. A pre|to sú ve|ve|rič|ky hne|dé. Tá pr|vá však ka|ždú je|seň stá|le ská|če za tr|pa|slí|kom a pý|ta sa: „A čo je v žl|tom hrn|če|ku?“",
+      "imageId": "skrat_jesen",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_sykorka_smotana_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Kto pije smotanu?",
+      "body": "V trpasličej dedinke stála každé ráno pred každými dverami fľaša mlieka. Navrchu mala zlatý vrchnáčik a pod ním hrubú vrstvu smotany. Jedného rána trpaslík Miško zdvihol svoju fľašu a zostal stáť ako obarený. Vrchnáčik bol prederavený. Smotana zmizla. „Zlodej!“ zvolal a vytiahol z vrecka lupu. „Kto pil smotanu, má biele fúzy.“ Najprv sa pozrel na mačku. Mačka mala sivé fúzy. Potom na psa. Pes mal hnedé fúzy a celkom nevinný pohľad. Potom na dedka Jakuba. Dedko Jakub mal biele fúzy. Aj bielu bradu. Aj biele obočie. Taký bol odjakživa. V noci sa Miško schoval za dvere a čakal. Na úsvite si na fľašu sadla malá modrá sýkorka. Ťuk, ťuk, ťuk! Prederavila zlatý vrchnáčik a namočila zobáčik do smotany. Keď ho zdvihla, mala biele fúzy. „Aha!“ zvolal Miško. Sýkorka naňho iba šibalsky žmurkla. Na druhé ráno postavil Miško vedľa fľaše náprstok plný smotany. Zlatý vrchnáčik tentoraz zostal celý. Náprstok bol prázdny. Na plote však sedelo sedem sýkoriek. A všetky mali biele fúzy.",
+      "syllable_body": "V tr|pa|sli|čej de|din|ke stá|la ka|ždé rá|no pred ka|ždý|mi dve|ra|mi fľa|ša mlie|ka. Na|vr|chu ma|la zla|tý vrch|ná|čik a pod ním hru|bú vr|stvu smo|ta|ny. Je|dné|ho rá|na tr|pa|slík Mi|ško zdvi|hol svo|ju fľa|šu a zo|stal stáť a|ko o|ba|re|ný. Vrch|ná|čik bol pre|de|ra|ve|ný. Smo|ta|na zmi|zla. „Zlo|dej!“ zvo|lal a vy|tia|hol z vrec|ka lu|pu. „Kto pil smo|ta|nu, má bie|le fú|zy.“ Naj|prv sa po|zrel na mač|ku. Mač|ka ma|la si|vé fú|zy. Po|tom na psa. Pes mal hne|dé fú|zy a cel|kom ne|vin|ný po|hľad. Po|tom na ded|ka Ja|ku|ba. Ded|ko Ja|kub mal bie|le fú|zy. Aj bie|lu bra|du. Aj bie|le o|bo|čie. Ta|ký bol od|jak|ži|va. V no|ci sa Mi|ško scho|val za dve|re a ča|kal. Na ú|svi|te si na fľa|šu sa|dla ma|lá mo|drá sý|kor|ka. Ťuk, ťuk, ťuk! Pre|de|ra|vi|la zla|tý vrch|ná|čik a na|mo|či|la zo|bá|čik do smo|ta|ny. Keď ho zdvi|hla, ma|la bie|le fú|zy. „A|ha!“ zvo|lal Mi|ško. Sý|kor|ka naň|ho i|ba ši|bal|sky žmur|kla. Na dru|hé rá|no po|sta|vil Mi|ško ved|ľa fľa|še ná|pr|stok pl|ný smo|ta|ny. Zla|tý vrch|ná|čik ten|to|raz zo|stal ce|lý. Ná|pr|stok bol práz|dny. Na plo|te však se|de|lo se|dem sý|ko|riek. A všet|ky ma|li bie|le fú|zy.",
+      "imageId": "sinicka_smetana",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_babka_zima_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Babka Zima",
+      "body": "Bol už koniec marca, ale na kopci stále sedela babka Zima. Ľadovými ihlicami štrikovala snehové vločky a striasala ich do doliny. Snežienky sa nemohli dostať zo snehu, vtáčiky sa triasli na holých konároch. Prvý prišiel medveď a zareval, až sa zatriasol celý kopec. Zima štrikovala ďalej. Medveďovi na nose narástol cencúľ. Ďateľ bubnoval tesne pri jej uchu. Trrrrr! Zima si iba upravila šatku. Potom kohút zakikiríkal z plného hrdla. Zima zívla a z úst jej vyletel oblak vločiek. Kohút zostal stáť biely ako socha. Vtom z diery vykukne myška. V labkách nesie hrnček, z ktorého sa parí. „Babka,“ povie, „je vám zima?“ Zima zastane s ihlicami vo vzduchu. Na to sa jej ešte nikto nespýtal. Vezme hrnček a usrkne. Teplo jej stečie do hrdla, do hrude, do ľadových prstov. A babka Zima sa začne usmievať a kvapkať. Kvap. Kvap, kvap. Večer z nej zostal už len biely obláčik. „Ďakujem za čaj,“ zašumelo z neho. „Uvidíme sa v novembri.“ Ráno stál na kopci prázdny hrnček. A v ňom kvitla snežienka.",
+      "syllable_body": "Bol už ko|niec mar|ca, a|le na kop|ci stá|le se|de|la bab|ka Zi|ma. Ľa|do|vý|mi i|hli|ca|mi štri|ko|va|la sne|ho|vé vloč|ky a stria|sa|la ich do do|li|ny. Sne|žien|ky sa ne|mo|hli do|stať zo sne|hu, vtá|či|ky sa tria|sli na ho|lých ko|ná|roch. Pr|vý pri|šiel me|dveď a za|re|val, až sa za|tria|sol ce|lý ko|pec. Zi|ma štri|ko|va|la ďa|lej. Me|dve|ďo|vi na no|se na|rá|stol cen|cúľ. Ďa|teľ bub|no|val te|sne pri jej u|chu. Tr|rr|rr! Zi|ma si i|ba u|pra|vi|la šat|ku. Po|tom ko|hút za|ki|ki|rí|kal z pl|né|ho hr|dla. Zi|ma zí|vla a z úst jej vy|le|tel o|blak vlo|čiek. Ko|hút zo|stal stáť bie|ly a|ko so|cha. Vtom z die|ry vy|ku|kne my|ška. V lab|kách ne|sie hrn|ček, z kto|ré|ho sa pa|rí. „Bab|ka,“ po|vie, „je vám zi|ma?“ Zi|ma za|sta|ne s i|hli|ca|mi vo vzdu|chu. Na to sa jej e|šte ni|kto ne|spý|tal. Ve|zme hrn|ček a u|sr|kne. Te|plo jej ste|čie do hr|dla, do hru|de, do ľa|do|vých pr|stov. A bab|ka Zi|ma sa zač|ne u|smie|vať a kvap|kať. Kvap. Kvap, kvap. Ve|čer z nej zo|stal už len bie|ly o|blá|čik. „Ďa|ku|jem za čaj,“ za|šu|me|lo z ne|ho. „U|vi|dí|me sa v no|vem|bri.“ Rá|no stál na kop|ci práz|dny hrn|ček. A v ňom kvi|tla sne|žien|ka.",
+      "imageId": "babica_zima",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_papradove_semienko_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Papraďové semienko",
+      "body": "Na Jánsku noc, najkratšiu noc v roku, papraď zhodí semienko. Komu sa papraďové semienko dostane do topánky, ten rozumie reči zvierat. Tak hovorila babka. O polnoci sa trpaslíčka Zlatka vkradla medzi papraď. Nič nevidela. Zívla a pobrala sa domov. Vtom ju niečo pošteklilo v topánke. A zrazu počula. „Zase mi spadol oriešok do diery,“ hundrala veverička. „Kvak, kvak, povedz to ešte raz!“ chichotali sa žaby v mláke. „Muchy, samé muchy,“ vzdychala krava. A kocúr na plote šepkal: „Zajtra ukradnem klobásu.“ Zlatka sa smiala, až si musela sadnúť do machu. Potom prišla ku gazdovstvu. Pred dverami ležal starý pes. Pozeral do okna, kde spal chlapček, a ticho, celkom ticho mrmlal: „Dobrú noc. Dobrú noc. Postrážim ťa.“ Zlatka dlho stála pri plote. Na úsvite ju semienko už poriadne tlačilo. Vyzula si topánku a vytriasla ju. Vypadlo z nej zlaté zrniečko a stratilo sa v tráve. Veveričke už nerozumela, žabám tiež nie. Keď však šla popri gazdovstve, starý pes jej zavrtel chvostom. Tomu rozumela celkom bez semienka.",
+      "syllable_body": "Na Ján|sku noc, naj|krat|šiu noc v ro|ku, pa|praď zho|dí se|mien|ko. Ko|mu sa pa|pra|ďo|vé se|mien|ko do|sta|ne do to|pán|ky, ten ro|zu|mie re|či zvie|rat. Tak ho|vo|ri|la bab|ka. O pol|no|ci sa tr|pa|slíč|ka Zlat|ka vkra|dla me|dzi pa|praď. Nič ne|vi|de|la. Zí|vla a po|bra|la sa do|mov. Vtom ju nie|čo po|šte|kli|lo v to|pán|ke. A zra|zu po|ču|la. „Za|se mi spa|dol o|rie|šok do die|ry,“ hun|dra|la ve|ve|rič|ka. „Kvak, kvak, po|vedz to e|šte raz!“ chi|cho|ta|li sa ža|by v mlá|ke. „Mu|chy, sa|mé mu|chy,“ vzdy|cha|la kra|va. A ko|cúr na plo|te šep|kal: „Zaj|tra u|kra|dnem klo|bá|su.“ Zlat|ka sa smia|la, až si mu|se|la sa|dnúť do ma|chu. Po|tom pri|šla ku ga|zdov|stvu. Pred dve|ra|mi le|žal sta|rý pes. Po|ze|ral do o|kna, kde spal chlap|ček, a ti|cho, cel|kom ti|cho mr|mlal: „Do|brú noc. Do|brú noc. Po|strá|žim ťa.“ Zlat|ka dl|ho stá|la pri plo|te. Na ú|svi|te ju se|mien|ko už po|ria|dne tla|či|lo. Vy|zu|la si to|pán|ku a vy|tria|sla ju. Vy|pa|dlo z nej zla|té zr|nieč|ko a stra|ti|lo sa v trá|ve. Ve|ve|rič|ke už ne|ro|zu|me|la, ža|bám tiež nie. Keď však šla po|pri gaz|dov|stve, sta|rý pes jej za|vr|tel chvo|stom. To|mu ro|zu|me|la cel|kom bez se|mien|ka.",
+      "imageId": "praprotno_seme",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_trpaslik_ozveny_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Trpaslík, ktorý chytá ozveny",
+      "body": "Vysoko v horách, kde už nerastú smreky, žije trpaslík s dlhou sivou bradou. Jaskyňu má plnú prázdnych pohárov. Keď niekto v doline zavýska, trpaslík chytí jeho hlas do pohára. Rýchlo ho zatvorí, trošku ním zatrasie a znova ho otvorí. A hlas sa vráti do doliny: „Hoj… hoj… hoj!“ Preto ozvena vždy trošku mešká. Najkrajšie hlasy si však trpaslík nechá. Na poličke má kukučku z mája, kravský zvonec z augusta a smiech dvoch dievčatiek, ktoré sa váľali v sene. V zime nie je v horách nikto. Sneh padá celkom potichu. Vtedy trpaslík vezme z poličky pohár a otvorí vrchnák. Len trošku, na jediné „kuku“. Potom ho rýchlo zatvorí, aby zostalo aj na zajtra. Toho roku však bola zima veľmi dlhá. Poháre sa vyprázdňovali jeden za druhým. Zostal už len smiech. Trpaslík sa naň dlho díval. Potom otvoril vrchnák dokorán. Smiech sa skotúľal cez skaly, cez zasnežené strechy, dolu do doliny. Ľudia zdvihli hlavy. „Kto sa to smeje?“ Nikto nevedel. Tak sa smiali všetci. A do jari mal trpaslík zasa plný pohár.",
+      "syllable_body": "Vy|so|ko v ho|rách, kde už ne|ra|stú smre|ky, ži|je tr|pa|slík s dl|hou si|vou bra|dou. Ja|sky|ňu má pl|nú práz|dnych po|há|rov. Keď nie|kto v do|li|ne za|vý|ska, tr|pa|slík chy|tí je|ho hlas do po|há|ra. Rý|chlo ho za|tvo|rí, tro|šku ním za|tra|sie a zno|va ho o|tvo|rí. A hlas sa vrá|ti do do|li|ny: „Hoj… hoj… hoj!“ Pre|to o|zve|na vždy tro|šku me|šká. Naj|kraj|šie hla|sy si však tr|pa|slík ne|chá. Na po|lič|ke má ku|kuč|ku z má|ja, krav|ský zvo|nec z au|gu|sta a smiech dvoch die|vča|tiek, kto|ré sa vá|ľa|li v se|ne. V zi|me nie je v ho|rách ni|kto. Sneh pa|dá cel|kom po|ti|chu. Vte|dy tr|pa|slík ve|zme z po|lič|ky po|hár a o|tvo|rí vrch|nák. Len tro|šku, na je|di|né „ku|ku“. Po|tom ho rý|chlo za|tvo|rí, a|by zo|sta|lo aj na zaj|tra. To|ho ro|ku však bo|la zi|ma veľ|mi dl|há. Po|há|re sa vy|práz|dňo|va|li je|den za dru|hým. Zo|stal už len smiech. Tr|pa|slík sa naň dl|ho dí|val. Po|tom o|tvo|ril vrch|nák do|ko|rán. Smiech sa sko|tú|ľal cez ska|ly, cez za|sne|že|né stre|chy, do|lu do do|li|ny. Ľu|dia zdvi|hli hla|vy. „Kto sa to sme|je?“ Ni|kto ne|ve|del. Tak sa smia|li všet|ci. A do ja|ri mal tr|pa|slík za|sa pl|ný po|hár.",
+      "imageId": "skrat_odmev",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
     }
   ]
 }

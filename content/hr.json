@@ -4196,6 +4196,96 @@
         "syllablesReviewed": true,
         "imageAccuracy": "verified"
       }
+    },
+    {
+      "id": "fairy_tales_patuljak_jesen_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Patuljak koji boji jesen",
+      "body": "Svake jeseni, kad ujutro paučine vise pune rose, patuljak Kistić otvori svoja tri lončića s bojom: crveni, žuti i smeđi. Onda oboji šumu, list po list. Javor crveno, bukvu smeđe, a hrast na kraju, jer je hrast uvijek posljednji. Nekoć davno, kad su vjeverice još bile sive kao miševi, za patuljkom je cijeli dan skakutala mala vjeverica. „Što je u smeđem lončiću?“ „Boja.“ „Je li slatka?“ „Nije.“ „Je li mekana?“ „Nije!“ „Smijem li kušati?“ „Ne i ne!“ Kad se patuljak popeo na javor, vjeverica je zavirila u smeđi lončić. Nagnula se malo. Pa još malo. Pljus! Iz lončića je provirila sasvim smeđa vjeverica. Smeđi nos, smeđe šapice, smeđi rep. Curilo je s nje kao s krova. Patuljak je zastenjao. Smeđe boje nije ostalo ni za jedan list, a breze su još bile sasvim zelene. Što sad? Patuljak je pogledao žuti lončić. Pa breze. Pa opet lončić. I obojio ih je žuto, od dna do vrha. Zato su breze ujesen žute. I zato su vjeverice smeđe. A ona prva i dalje svake jeseni skakuće za patuljkom i pita: „A što je u žutom lončiću?“",
+      "syllable_body": "Sva|ke je|se|ni, kad u|ju|tro pa|u|či|ne vi|se pu|ne ro|se, pa|tu|ljak Ki|stić o|tvo|ri svo|ja tri lon|či|ća s bo|jom: cr|ve|ni, žu|ti i sme|đi. On|da o|bo|ji šu|mu, list po list. Ja|vor cr|ve|no, bu|kvu sme|đe, a hrast na kra|ju, jer je hrast u|vi|jek po|sljed|nji. Ne|koć dav|no, kad su vje|ve|ri|ce još bi|le si|ve ka|o mi|še|vi, za pa|tulj|kom je ci|je|li dan ska|ku|ta|la ma|la vje|ve|ri|ca. „Što je u sme|đem lon|či|ću?“ „Bo|ja.“ „Je li sla|tka?“ „Ni|je.“ „Je li me|ka|na?“ „Ni|je!“ „Smi|jem li ku|ša|ti?“ „Ne i ne!“ Kad se pa|tu|ljak po|pe|o na ja|vor, vje|ve|ri|ca je za|vi|ri|la u sme|đi lon|čić. Na|gnu|la se ma|lo. Pa još ma|lo. Pljus! Iz lon|či|ća je pro|vi|ri|la sa|svim sme|đa vje|ve|ri|ca. Sme|đi nos, sme|đe ša|pi|ce, sme|đi rep. Cu|ri|lo je s nje ka|o s kro|va. Pa|tu|ljak je za|ste|nja|o. Sme|đe bo|je ni|je o|sta|lo ni za je|dan list, a bre|ze su još bi|le sa|svim ze|le|ne. Što sad? Pa|tu|ljak je po|gle|da|o žu|ti lon|čić. Pa bre|ze. Pa o|pet lon|čić. I o|bo|ji|o ih je žu|to, od dna do vr|ha. Za|to su bre|ze u|je|sen žu|te. I za|to su vje|ve|ri|ce sme|đe. A o|na pr|va i da|lje sva|ke je|se|ni ska|ku|će za pa|tulj|kom i pi|ta: „A što je u žu|tom lon|či|ću?“",
+      "imageId": "skrat_jesen",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_sjenica_vrhnje_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Tko pije vrhnje?",
+      "body": "U patuljačkom selu svako je jutro pred vratima stajala boca mlijeka. Na vrhu je imala zlatni poklopčić, a ispod njega debeo sloj vrhnja. Jednog jutra patuljak Mirko podigao je bocu i ukočio se. Poklopčić je bio probušen. Vrhnje je nestalo. „Lopov!“ viknuo je i izvukao povećalo iz džepa. „Tko je pio vrhnje, ima bijele brkove.“ Najprije je pogledao mačku. Mačka je imala sive brkove. Onda psa. Pas je imao smeđe brkove i nevin pogled. Onda djeda Jakova. Djed Jakov imao je bijele brkove. I bijelu bradu. I bijele obrve. Takav je bio oduvijek. Te je noći Mirko čekao iza vrata. U zoru je na bocu sletjela sjenica. Kuc, kuc, kuc! Probušila je zlatni poklopčić i umočila kljun u vrhnje. Kad ga je podigla, imala je bijele brkove. „Aha!“ viknuo je Mirko. Sjenica mu je samo namignula. Sljedećeg jutra Mirko je pokraj boce stavio naprstak pun vrhnja. Zlatni poklopčić ostao je čitav. Naprstak je bio prazan. Ali na ogradi je sjedilo sedam sjenica. I sve su imale bijele brkove.",
+      "syllable_body": "U pa|tu|ljač|kom se|lu sva|ko je ju|tro pred vra|ti|ma sta|ja|la bo|ca mli|je|ka. Na vr|hu je i|ma|la zlat|ni po|klop|čić, a i|spod nje|ga de|be|o sloj vrh|nja. Je|dnog ju|tra pa|tu|ljak Mir|ko po|di|ga|o je bo|cu i u|ko|či|o se. Po|klop|čić je bi|o pro|bu|šen. Vrh|nje je ne|sta|lo. „Lo|pov!“ vi|knu|o je i i|zvu|ka|o po|ve|ća|lo iz dže|pa. „Tko je pi|o vrh|nje, i|ma bi|je|le br|ko|ve.“ Naj|pri|je je po|gle|da|o mač|ku. Mač|ka je i|ma|la si|ve br|ko|ve. On|da psa. Pas je i|ma|o sme|đe br|ko|ve i ne|vin po|gled. On|da dje|da Ja|ko|va. Djed Ja|kov i|ma|o je bi|je|le br|ko|ve. I bi|je|lu bra|du. I bi|je|le o|br|ve. Ta|kav je bi|o o|du|vi|jek. Te je no|ći Mir|ko če|ka|o i|za vra|ta. U zo|ru je na bo|cu sle|tje|la sje|ni|ca. Kuc, kuc, kuc! Pro|bu|ši|la je zlat|ni po|klop|čić i u|mo|či|la kljun u vrh|nje. Kad ga je po|di|gla, i|ma|la je bi|je|le br|ko|ve. „A|ha!“ vi|knu|o je Mir|ko. Sje|ni|ca mu je sa|mo na|mi|gnu|la. Slje|de|ćeg ju|tra Mir|ko je po|kraj bo|ce sta|vi|o na|pr|stak pun vrh|nja. Zlat|ni po|klop|čić o|sta|o je či|tav. Na|pr|stak je bi|o pra|zan. A|li na o|gra|di je sje|di|lo se|dam sje|ni|ca. I sve su i|ma|le bi|je|le br|ko|ve.",
+      "imageId": "sinicka_smetana",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_baka_zima_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Baka Zima",
+      "body": "Bio je već kraj ožujka, ali na brdu je još uvijek sjedila baka Zima. Ledenim iglama plela je pahuljice i tresla ih po dolini. Visibabe nisu mogle izići iz snijega, ptice su drhtale na golim granama. Prvi je došao medvjed i zarikao tako da se zatreslo cijelo brdo. Zima je plela dalje. Medvjedu je na nosu narasla ledenica. Djetlić je bubnjao tik uz njezino uho. Trrrrr! Zima je samo popravila maramu. Onda je pijetao zakukurikao iz sveg glasa. Zima je zijevnula i iz usta joj je izletio oblak pahuljica. Pijetao je ostao bijel kao kip. Tada iz rupe proviri mali miš. U šapicama nosi šalicu koja se puši. „Bako“, kaže, „je li vam hladno?“ Zima zastane s iglama u zraku. To je još nitko nije pitao. Uzme šalicu i srkne. Toplina joj poteče niz grlo, u prsa, u ledene prste. I baka Zima počne se smiješiti i kapati. Kap. Kap, kap. Navečer je od nje ostao samo bijeli oblačić. „Hvala na čaju“, zašuštalo je iz njega. „Vidimo se u studenom.“ Ujutro je na brdu stajala prazna šalica. A u njoj je cvala visibaba.",
+      "syllable_body": "Bi|o je već kraj o|žuj|ka, a|li na br|du je još u|vi|jek sje|di|la ba|ka Zi|ma. Le|de|nim i|gla|ma ple|la je pa|hu|lji|ce i tre|sla ih po do|li|ni. Vi|si|ba|be ni|su mo|gle i|zi|ći iz sni|je|ga, pti|ce su drh|ta|le na go|lim gra|na|ma. Pr|vi je do|ša|o med|vjed i za|ri|ka|o ta|ko da se za|tre|slo ci|je|lo br|do. Zi|ma je ple|la da|lje. Med|vje|du je na no|su na|ra|sla le|de|ni|ca. Dje|tlić je bub|nja|o tik uz nje|zi|no u|ho. Tr|rr|rr! Zi|ma je sa|mo po|pra|vi|la ma|ra|mu. On|da je pi|je|ta|o za|ku|ku|ri|ka|o iz sveg gla|sa. Zi|ma je zi|jev|nu|la i iz u|sta joj je i|zle|ti|o o|blak pa|hu|lji|ca. Pi|je|ta|o je o|sta|o bi|jel ka|o kip. Ta|da iz ru|pe pro|vi|ri ma|li miš. U ša|pi|ca|ma no|si ša|li|cu ko|ja se pu|ši. „Ba|ko“, ka|že, „je li vam hla|dno?“ Zi|ma za|sta|ne s i|gla|ma u zra|ku. To je još ni|tko ni|je pi|ta|o. U|zme ša|li|cu i sr|kne. To|pli|na joj po|te|če niz gr|lo, u pr|sa, u le|de|ne pr|ste. I ba|ka Zi|ma poč|ne se smi|je|ši|ti i ka|pa|ti. Kap. Kap, kap. Na|ve|čer je od nje o|sta|o sa|mo bi|je|li o|bla|čić. „Hva|la na ča|ju“, za|šu|šta|lo je iz nje|ga. „Vi|di|mo se u stu|de|nom.“ U|ju|tro je na br|du sta|ja|la pra|zna ša|li|ca. A u njoj je cva|la vi|si|ba|ba.",
+      "imageId": "babica_zima",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_sjemenka_paprati_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Sjemenka paprati",
+      "body": "Na Ivanjsku noć, najkraću noć u godini, paprat baci sjeme. Komu sjemenka paprati upadne u cipelu, razumije jezik životinja. Tako je govorila baka. U ponoć se patuljica Zlata prikrala među paprat. Ništa nije vidjela. Zijevnula je i krenula kući. Tada ju je nešto poškakljalo u cipeli. I odjednom je čula. „Opet mi je lješnjak upao u rupu“, gunđala je vjeverica. „Kre, kre, ispričaj to još jednom!“ hihotale su se žabe u lokvi. „Muhe, same muhe“, uzdisala je krava. A mačak na ogradi šaptao je: „Sutra ću ukrasti kobasicu.“ Zlata se smijala tako da je morala sjesti u mahovinu. Onda je došla do seoske kuće. Pred vratima je ležao stari pas. Gledao je u prozor iza kojeg je spavao dječak i tiho, sasvim tiho mrmljao: „Laku noć. Laku noć. Čuvat ću te.“ Zlata je dugo stajala uz ogradu. U zoru ju je sjemenka već dobro žuljala. Izula je cipelu i istresla je. Iz nje je ispalo zlatno zrnce i nestalo u travi. Vjevericu više nije razumjela, ni žabe. Ali kad je prošla pokraj kuće, stari joj je pas mahnuo repom. To je razumjela i bez sjemenke.",
+      "syllable_body": "Na I|vanj|sku noć, naj|kra|ću noć u go|di|ni, pa|prat ba|ci sje|me. Ko|mu sje|men|ka pa|pra|ti u|pa|dne u ci|pe|lu, ra|zu|mi|je je|zik ži|vo|ti|nja. Ta|ko je go|vo|ri|la ba|ka. U po|noć se pa|tu|lji|ca Zla|ta pri|kra|la me|đu pa|prat. Ni|šta ni|je vi|dje|la. Zi|jev|nu|la je i kre|nu|la ku|ći. Ta|da ju je ne|što po|ška|klja|lo u ci|pe|li. I o|dje|dnom je ču|la. „O|pet mi je lješ|njak u|pa|o u ru|pu“, gun|đa|la je vje|ve|ri|ca. „Kre, kre, i|spri|čaj to još je|dnom!“ hi|ho|ta|le su se ža|be u lo|kvi. „Mu|he, sa|me mu|he“, u|zdi|sa|la je kra|va. A ma|čak na o|gra|di ša|pta|o je: „Su|tra ću u|kra|sti ko|ba|si|cu.“ Zla|ta se smi|ja|la ta|ko da je mo|ra|la sje|sti u ma|ho|vi|nu. On|da je do|šla do se|o|ske ku|će. Pred vra|ti|ma je le|ža|o sta|ri pas. Gle|da|o je u pro|zor i|za ko|jeg je spa|va|o dje|čak i ti|ho, sa|svim ti|ho mr|mlja|o: „La|ku noć. La|ku noć. Ču|vat ću te.“ Zla|ta je du|go sta|ja|la uz o|gra|du. U zo|ru ju je sje|men|ka već do|bro žu|lja|la. I|zu|la je ci|pe|lu i i|stre|sla je. Iz nje je i|spa|lo zlat|no zrn|ce i ne|sta|lo u tra|vi. Vje|ve|ri|cu vi|še ni|je ra|zu|mje|la, ni ža|be. A|li kad je pro|šla po|kraj ku|će, sta|ri joj je pas ma|hnu|o re|pom. To je ra|zu|mje|la i bez sje|men|ke.",
+      "imageId": "praprotno_seme",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_patuljak_jeka_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Patuljak koji hvata jeku",
+      "body": "Visoko u planinama, gdje više ne rastu smreke, živi patuljak duge sijede brade. U špilji ima mnoštvo praznih staklenki. Kad netko u dolini zakliče, patuljak uhvati glas u staklenku. Brzo je zatvori, malo je protrese i opet otvori. I glas se vrati u dolinu: „Hoj… hoj… hoj!“ Zato jeka uvijek malo zakasni. Najljepše glasove patuljak ipak zadrži za sebe. Na polici ima kukavicu iz svibnja, kravlje zvono iz kolovoza i smijeh dviju djevojčica koje su se valjale po sijenu. Zimi u planinama nema nikoga. Snijeg pada bez glasa. Tada patuljak uzme staklenku s police i otvori poklopac. Samo malo, za jedno jedino „ku-ku“. Onda je brzo zatvori, da ostane i za sutra. No te je godine zima bila vrlo duga. Staklenke su se praznile, jedna za drugom. Ostao je samo smijeh. Patuljak ga je dugo gledao. Onda je širom otvorio poklopac. Smijeh se otkotrljao preko stijena, preko zasniježenih krovova, dolje u dolinu. Ljudi su podigli glave. „Tko se to smije?“ Nitko nije znao. Pa su se smijali svi. I do proljeća je patuljak opet imao punu staklenku.",
+      "syllable_body": "Vi|so|ko u pla|ni|na|ma, gdje vi|še ne ra|stu smre|ke, ži|vi pa|tu|ljak du|ge si|je|de bra|de. U špi|lji i|ma mnoš|tvo pra|znih sta|klen|ki. Kad ne|tko u do|li|ni za|kli|če, pa|tu|ljak u|hva|ti glas u sta|klen|ku. Br|zo je za|tvo|ri, ma|lo je pro|tre|se i o|pet o|tvo|ri. I glas se vra|ti u do|li|nu: „Hoj… hoj… hoj!“ Za|to je|ka u|vi|jek ma|lo za|ka|sni. Naj|lje|pše gla|so|ve pa|tu|ljak i|pak za|dr|ži za se|be. Na po|li|ci i|ma ku|ka|vi|cu iz svib|nja, krav|lje zvo|no iz ko|lo|vo|za i smi|jeh dvi|ju dje|voj|či|ca ko|je su se va|lja|le po si|je|nu. Zi|mi u pla|ni|na|ma ne|ma ni|ko|ga. Sni|jeg pa|da bez gla|sa. Ta|da pa|tu|ljak u|zme sta|klen|ku s po|li|ce i o|tvo|ri po|klo|pac. Sa|mo ma|lo, za je|dno je|di|no „ku-ku“. On|da je br|zo za|tvo|ri, da o|sta|ne i za su|tra. No te je go|di|ne zi|ma bi|la vr|lo du|ga. Sta|klen|ke su se pra|zni|le, je|dna za dru|gom. O|sta|o je sa|mo smi|jeh. Pa|tu|ljak ga je du|go gle|da|o. On|da je ši|rom o|tvo|ri|o po|klo|pac. Smi|jeh se o|tko|tr|lja|o pre|ko sti|je|na, pre|ko za|sni|je|že|nih kro|vo|va, do|lje u do|li|nu. Lju|di su po|di|gli gla|ve. „Tko se to smi|je?“ Ni|tko ni|je zna|o. Pa su se smi|ja|li svi. I do pro|lje|ća je pa|tu|ljak o|pet i|ma|o pu|nu sta|klen|ku.",
+      "imageId": "skrat_odmev",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
     }
   ]
 }

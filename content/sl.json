@@ -4546,6 +4546,96 @@
         "syllablesReviewed": true,
         "imageAccuracy": "verified"
       }
+    },
+    {
+      "id": "fairy_tales_skrat_jesen_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Škrat, ki barva jesen",
+      "body": "Vsako jesen, ko zjutraj pajčevine visijo polne rose, škrat Čopič odpre svoje tri lončke: rdečega, rumenega in rjavega. Potem pobarva gozd, list za listom. Javor rdeče, bukev rjavo, hrast nazadnje, ker je hrast vedno zadnji. Nekoč, ko so bile veverice še sive kot miši, je za škratom ves dan skakala mala veverica. »Kaj je v rjavem lončku?« »Barva.« »Je sladka?« »Ne.« »Je mehka?« »Ne!« »Lahko pokusim?« »Ne in ne!« Ko je škrat splezal na javor, je veverica pokukala v rjavi lonček. Nagnila se je malo. Pa še malo. Čof! Iz lončka je pogledala čisto rjava veverica. Rjav nos, rjave tačke, rjav rep. Kapljalo je z nje kot s strehe. Škrat je zastokal. Rjave barve ni ostalo niti za en list, breze pa so bile še vse zelene. Kaj zdaj? Škrat je pogledal rumeni lonček. Pa breze. Pa spet lonček. In jih je pobarval rumeno, od spodaj do vrha. Zato so breze jeseni rumene. In zato so veverice rjave. Tista prva pa vsako jesen še vedno skače za škratom in sprašuje: »Kaj pa je v rumenem lončku?«",
+      "syllable_body": "Vsa|ko je|sen, ko zju|traj paj|če|vi|ne vi|si|jo pol|ne ro|se, škrat Čo|pič od|pre svo|je tri lon|čke: r|de|če|ga, ru|me|ne|ga in r|ja|ve|ga. Po|tem po|bar|va gozd, list za li|stom. Ja|vor r|de|če, bu|kev r|ja|vo, hrast na|zad|nje, ker je hrast ved|no zad|nji. Ne|koč, ko so bi|le ve|ve|ri|ce še si|ve kot mi|ši, je za škra|tom ves dan ska|ka|la ma|la ve|ve|ri|ca. »Kaj je v r|ja|vem lon|čku?« »Bar|va.« »Je slad|ka?« »Ne.« »Je meh|ka?« »Ne!« »Lah|ko po|ku|sim?« »Ne in ne!« Ko je škrat sple|zal na ja|vor, je ve|ve|ri|ca po|ku|ka|la v rja|vi lon|ček. Nag|ni|la se je ma|lo. Pa še ma|lo. Čof! Iz lon|čka je po|gle|da|la či|sto rja|va ve|ve|ri|ca. R|jav nos, rja|ve tač|ke, r|jav rep. Kap|lja|lo je z nje kot s stre|he. Škrat je za|sto|kal. Rja|ve bar|ve ni o|sta|lo ni|ti za en list, bre|ze pa so bi|le še vse ze|le|ne. Kaj zdaj? Škrat je po|gle|dal ru|me|ni lon|ček. Pa bre|ze. Pa spet lon|ček. In jih je po|bar|val ru|me|no, od spo|daj do vr|ha. Za|to so bre|ze je|se|ni ru|me|ne. In za|to so ve|ve|ri|ce rja|ve. Ti|sta pr|va pa vsa|ko je|sen še ved|no ska|če za škra|tom in spra|šu|je: »Kaj pa je v ru|me|nem lon|čku?«",
+      "imageId": "skrat_jesen",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_sinicka_smetana_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Kdo pije smetano?",
+      "body": "V škratovski vasi je vsako jutro pred vrati stala steklenica mleka. Na vrhu je imela zlato kapico, pod kapico pa debelo plast smetane. Nekega jutra je škrat Mihec dvignil steklenico in obstal. Kapica je bila preluknjana. Smetana je izginila. »Tat!« je zavpil in iz žepa potegnil povečevalno steklo. »Kdor je pil smetano, ima bele brke.« Najprej je pogledal mačko. Mačka je imela sive brke. Potem psa. Pes je imel rjave brke in nedolžen pogled. Potem dedka Jaka. Dedek Jaka je imel bele brke. In belo brado. In bele obrvi. Takšen je bil že od nekdaj. Tisto noč je Mihec čakal za vrati. Ob zori je na steklenico sedla sinička. Tok, tok, tok! je kljuvala skozi zlato kapico in pomočila kljun v smetano. Ko ga je dvignila, je imela bele brke. »Aha!« je zavpil Mihec. Sinička je samo pomežiknila. Naslednje jutro je Mihec ob steklenico postavil naprstnik smetane. Zlata kapica je ostala cela. Naprstnik je bil prazen. Na ograji pa je sedelo sedem siničk. In vse so imele bele brke.",
+      "syllable_body": "V škra|tovs|ki va|si je vsa|ko ju|tro pred vra|ti sta|la ste|kle|ni|ca mle|ka. Na vr|hu je i|me|la zla|to ka|pi|co, pod ka|pi|co pa de|be|lo plast sme|ta|ne. Ne|ke|ga ju|tra je škrat Mi|hec dvig|nil ste|kle|ni|co in ob|stal. Ka|pi|ca je bi|la pre|lu|knja|na. Sme|ta|na je iz|gi|ni|la. »Tat!« je za|vpil in iz že|pa po|teg|nil po|ve|če|val|no ste|klo. »Kdor je pil sme|ta|no, i|ma be|le br|ke.« Naj|prej je po|gle|dal mač|ko. Mač|ka je i|me|la si|ve br|ke. Po|tem psa. Pes je i|mel rja|ve br|ke in ne|dol|žen po|gled. Po|tem ded|ka Ja|ka. De|dek Ja|ka je i|mel be|le br|ke. In be|lo bra|do. In be|le o|br|vi. Tak|šen je bil že od nek|daj. Ti|sto noč je Mi|hec ča|kal za vra|ti. Ob zo|ri je na ste|kle|ni|co se|dla si|nič|ka. Tok, tok, tok! je klju|va|la sko|zi zla|to ka|pi|co in po|mo|či|la kljun v sme|ta|no. Ko ga je dvig|ni|la, je i|me|la be|le br|ke. »A|ha!« je za|vpil Mi|hec. Si|nič|ka je sa|mo po|me|ži|kni|la. Na|sled|nje ju|tro je Mi|hec ob ste|kle|ni|co po|sta|vil na|prst|nik sme|ta|ne. Zla|ta ka|pi|ca je o|sta|la ce|la. Na|prst|nik je bil pra|zen. Na o|gra|ji pa je se|de|lo se|dem si|ničk. In vse so i|me|le be|le br|ke.",
+      "imageId": "sinicka_smetana",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_babica_zima_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Babica Zima",
+      "body": "Bil je že konec marca, a na hribu je še vedno sedela babica Zima. Z ledenimi pletilkami je pletla snežinke in jih stresala po dolini. Zvončki niso mogli iz snega, ptice so drgetale na golih vejah. Prvi je prišel medved in zarjovel, da se je stresel ves hrib. Zima je pletla naprej. Medvedu je na nosu zrasla ledena sveča. Detel je bobnal tik ob njenem ušesu. Trrrrr! Zima si je samo popravila ruto. Potem je petelin zakikirikal na vse grlo. Zima je zazehala in iz ust ji je zletel oblak snežink. Petelin je obstal bel kot kipec. Tedaj iz luknje pokuka miška. V tačkah nese skodelico, ki se kadi. »Babica,« reče, »ali vas zebe?« Zima obstane s pletilkami v zraku. Tega je še nihče ni vprašal. Vzame skodelico in srkne. Toplo ji steče v grlo, v prsi, v ledene prste. In babica Zima se začne smehljati in kapljati. Kap. Kap, kap. Zvečer je bil od nje samo še bel oblaček. »Hvala za čaj,« je zašumelo iz njega. »Se vidimo novembra.« Zjutraj je na hribu stala prazna skodelica. V njej pa je cvetel zvonček.",
+      "syllable_body": "Bil je že ko|nec mar|ca, a na hri|bu je še ved|no se|de|la ba|bi|ca Zi|ma. Z le|de|ni|mi ple|til|ka|mi je ple|tla sne|žin|ke in jih stre|sa|la po do|li|ni. Zvon|čki ni|so mo|gli iz sne|ga, pti|ce so dr|ge|ta|le na go|lih ve|jah. Pr|vi je pri|šel me|dved in zar|jo|vel, da se je stre|sel ves hrib. Zi|ma je ple|tla na|prej. Me|dve|du je na no|su zra|sla le|de|na sve|ča. De|tel je bob|nal tik ob nje|nem u|še|su. Tr|rr|rr! Zi|ma si je sa|mo po|pra|vi|la ru|to. Po|tem je pe|te|lin za|ki|ki|ri|kal na vse gr|lo. Zi|ma je za|ze|ha|la in iz ust ji je zle|tel o|blak sne|žink. Pe|te|lin je ob|stal bel kot ki|pec. Te|daj iz lu|knje po|ku|ka mi|ška. V tač|kah ne|se sko|de|li|co, ki se ka|di. »Ba|bi|ca,« re|če, »a|li vas ze|be?« Zi|ma ob|sta|ne s ple|til|ka|mi v zra|ku. Te|ga je še nih|če ni vpra|šal. Vza|me sko|de|li|co in sr|kne. To|plo ji ste|če v gr|lo, v pr|si, v le|de|ne pr|ste. In ba|bi|ca Zi|ma se zač|ne smeh|lja|ti in kap|lja|ti. Kap. Kap, kap. Zve|čer je bil od nje sa|mo še bel o|bla|ček. »Hva|la za čaj,« je za|šu|me|lo iz nje|ga. »Se vi|di|mo no|vem|bra.« Zju|traj je na hri|bu sta|la praz|na sko|de|li|ca. V njej pa je cve|tel zvon|ček.",
+      "imageId": "babica_zima",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_praprotno_seme_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Praprotno seme",
+      "body": "Na kresno noč, najkrajšo noč v letu, praprot odvrže seme. Komur se praprotno seme vsuje v čevelj, razume govorico živali. Tako je rekla babica. Palčica Zlatka se je opolnoči splazila med praprot. Ničesar ni videla. Zazehala je in se obrnila proti domu. Tedaj jo je v čevlju nekaj požgečkalo. In naenkrat je slišala. »Spet mi je padel lešnik v luknjo,« je godrnjala veverica. »Kva, kva, povej še enkrat!« so se v luži hahljale žabe. »Muhe, same muhe,« je vzdihovala krava. Maček na ograji pa je šepetal: »Jutri ukradem klobaso.« Zlatka se je smejala, da je morala sesti v mah. Potem je prišla do kmetije. Pred vrati je ležal star pes. Gledal je v okno, kjer je spal deček, in tiho, čisto tiho mrmral: »Lahko noč. Lahko noč. Pazil bom nate.« Zlatka je dolgo stala ob ograji. Ob zori jo je zrnce že pošteno žulilo. Sezula je čevelj in ga stresla. Ven je padlo zlato zrnce in izginilo v travi. Veverice ni razumela več, žab tudi ne. Ko pa je šla mimo kmetije, ji je stari pes pomahal z repom. To je razumela čisto brez semena.",
+      "syllable_body": "Na kre|sno noč, naj|kraj|šo noč v le|tu, pra|prot od|vr|že se|me. Ko|mur se pra|prot|no se|me vsu|je v če|velj, ra|zu|me go|vo|ri|co ži|va|li. Ta|ko je re|kla ba|bi|ca. Pal|či|ca Zlat|ka se je o|pol|no|či spla|zi|la med pra|prot. Ni|če|sar ni vi|de|la. Za|ze|ha|la je in se o|br|ni|la pro|ti do|mu. Te|daj jo je v čev|lju ne|kaj pož|geč|ka|lo. In na|en|krat je sli|ša|la. »Spet mi je pa|del leš|nik v lu|knjo,« je go|dr|nja|la ve|ve|ri|ca. »Kva, kva, po|vej še en|krat!« so se v lu|ži hah|lja|le ža|be. »Mu|he, sa|me mu|he,« je vzdi|ho|va|la kra|va. Ma|ček na o|gra|ji pa je še|pe|tal: »Ju|tri u|kra|dem klo|ba|so.« Zlat|ka se je sme|ja|la, da je mo|ra|la se|sti v mah. Po|tem je pri|šla do kme|ti|je. Pred vra|ti je le|žal star pes. Gle|dal je v o|kno, kjer je spal de|ček, in ti|ho, či|sto ti|ho mr|mral: »Lah|ko noč. Lah|ko noč. Pa|zil bom na|te.« Zlat|ka je dol|go sta|la ob o|gra|ji. Ob zo|ri jo je zrn|ce že po|šte|no žu|li|lo. Se|zu|la je če|velj in ga stre|sla. Ven je pad|lo zla|to zrn|ce in iz|gi|ni|lo v tra|vi. Ve|ve|ri|ce ni ra|zu|me|la več, žab tu|di ne. Ko pa je šla mi|mo kme|ti|je, ji je sta|ri pes po|ma|hal z re|pom. To je ra|zu|me|la či|sto brez se|me|na.",
+      "imageId": "praprotno_seme",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_skrat_odmev_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Škrat, ki lovi odmeve",
+      "body": "Visoko v gorah, kjer nehajo rasti smreke, živi škrat z dolgo sivo brado. V votlini ima polno praznih kozarcev. Kadar kdo v dolini zavriska, škrat glas ujame v kozarec. Hitro ga zapre, malo potrese in spet odpre. In glas se vrne v dolino: »Hoj … hoj … hoj!« Zato odmev vedno malo zamudi. Najlepše glasove pa si škrat obdrži. Na polici ima kukavico iz maja, kravji zvonec iz avgusta in smeh dveh deklic, ki sta se kotalili po senu. Pozimi v gorah ni nikogar. Sneg pada brez glasu. Takrat škrat vzame s police kozarec in odpre pokrovček. Le malo, za eno samo »ku-ku«. Potem hitro zapre, da bo ostalo še za jutri. Tisto leto pa je bila zima zelo dolga. Kozarci so se praznili, eden za drugim. Ostal je samo še smeh. Škrat ga je dolgo gledal. Potem je odprl pokrovček na stežaj. Smeh se je zakotalil čez skale, čez zasnežene strehe, dol v dolino. Ljudje so dvignili glave. »Kdo se smeje?« Nihče ni vedel. Zato so se kar smejali vsi. In do pomladi je imel škrat spet poln kozarec.",
+      "syllable_body": "Vi|so|ko v go|rah, kjer ne|ha|jo ra|sti smre|ke, ži|vi škrat z dol|go si|vo bra|do. V vo|tli|ni i|ma pol|no pra|znih ko|zar|cev. Ka|dar kdo v do|li|ni za|vris|ka, škrat glas u|ja|me v ko|za|rec. Hi|tro ga za|pre, ma|lo po|tre|se in spet od|pre. In glas se vr|ne v do|li|no: »Hoj … hoj … hoj!« Za|to od|mev ved|no ma|lo za|mu|di. Naj|lep|še gla|so|ve pa si škrat ob|dr|ži. Na po|li|ci i|ma ku|ka|vi|co iz ma|ja, krav|ji zvo|nec iz av|gu|sta in smeh dveh de|klic, ki sta se ko|ta|li|li po se|nu. Po|zi|mi v go|rah ni ni|ko|gar. Sneg pa|da brez gla|su. Ta|krat škrat vza|me s po|li|ce ko|za|rec in od|pre po|krov|ček. Le ma|lo, za e|no sa|mo »ku-ku«. Po|tem hi|tro za|pre, da bo o|sta|lo še za ju|tri. Ti|sto le|to pa je bi|la zi|ma ze|lo dol|ga. Ko|zar|ci so se pra|zni|li, e|den za dru|gim. O|stal je sa|mo še smeh. Škrat ga je dol|go gle|dal. Po|tem je od|prl po|krov|ček na ste|žaj. Smeh se je za|ko|ta|lil čez ska|le, čez za|sne|že|ne stre|he, dol v do|li|no. Lju|dje so dvig|ni|li gla|ve. »Kdo se sme|je?« Nih|če ni ve|del. Za|to so se kar sme|ja|li vsi. In do po|mla|di je i|mel škrat spet poln ko|za|rec.",
+      "imageId": "skrat_odmev",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
     }
   ]
 }
