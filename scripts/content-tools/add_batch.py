@@ -11,13 +11,13 @@ LANGS = ['sl', 'en', 'de', 'fr', 'es', 'ro', 'sk', 'hr']
 BANDS = [(20, 40), (40, 70), (70, 110), (110, 160), (160, 220)]
 NAMES = {'sl': 'Slovene', 'en': 'English', 'de': 'German', 'fr': 'French', 'es': 'Spanish',
          'ro': 'Romanian', 'sk': 'Slovak', 'hr': 'Croatian'}
-DATE = '2026-12-07'
+DATE = '2026-12-08'
 
 
 def review(lang):
     if lang == 'sl':
-        return {"status": "draft",
-                "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions) — for the owner's review",
+        return {"status": "reviewed",
+                "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, " + DATE,
                 "date": DATE, "nativeSpeaker": False, "syllablesReviewed": True, "imageAccuracy": "verified"}
     return {"status": "reviewed",
             "reviewer": f"Claude (original {NAMES[lang]} text, not a native speaker; syllable breaks checked)",

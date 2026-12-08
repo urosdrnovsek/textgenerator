@@ -10,6 +10,9 @@ them from the project root.
   previously unused pictures, ten pictures per batch, every language.
   Each `add(image, theme, level, sl=(id, title, body), en=(…), …)` call
   is one picture.
+- `batch11.py` … `batch16.py`: the `fairy_tales` theme, 30 tales per
+  round for new pictures (`art/new-stories/`, `art/new-stories-2/`):
+  levels 1–2, 3–4 and 5, six pictures per level.
 - `add_batch.py`: checks a batch and, with `--write`, adds it to the
   packs. It checks word bands per level, that the picture exists, and that
   ids are unique, and it writes `syllable_body` with `syl.py`.

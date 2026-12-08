@@ -3,18 +3,22 @@
 In this repository **Codex only makes pictures**. Claude writes the texts
 and the picture prompts; the project owner approves everything.
 
-## Current job: 30 new story pictures
+## Current job: 30 new story pictures, batch 2
 
-Everything is in `art/new-stories/`:
+Everything is in `art/new-stories-2/`:
 
 - `prompts/NN-<id>.md`: one self-contained prompt per picture (style,
   style-reference images, scene, hidden detail, light, rules).
 - `status.md`: the progress table.
 - `images/`: where the finished pictures go.
 
+**Do not open, read or use anything in `art/new-stories/`.** That was
+the first batch. It is finished, and its prompts must not be drawn again
+or mixed into this batch. Work only from `art/new-stories-2/`.
+
 ## What you do
 
-1. Open `art/new-stories/status.md` and take the rows marked `todo`, in
+1. Open `art/new-stories-2/status.md` and take the rows marked `todo`, in
    order.
 2. **Make `01` first and stop.** The owner checks that it matches the
    app's style before you go on. Continue when `01` is `approved` (or
@@ -23,7 +27,7 @@ Everything is in `art/new-stories/`:
    image tool the four style-reference images the prompt lists
    (`assets/images/…`) as **style references only**: copy the painting
    style, not the content.
-4. Save the picture as `art/new-stories/images/<id>.png` (the path is at
+4. Save the picture as `art/new-stories-2/images/<id>.png` (the path is at
    the top of each prompt). Square, 1:1, native resolution (1024×1024 is
    ideal). Don't downscale or convert. The owner makes the 512×512 JPEGs
    later.
@@ -38,7 +42,7 @@ Everything is in `art/new-stories/`:
 - If a prompt can't be followed (a tool limit or refusal), write that in
   "Notes" and leave the prompt as it is. Claude will fix it.
 - **Never edit** the prompt files, `make_prompts.py`, or anything outside
-  `art/new-stories/images/` and `art/new-stories/status.md`. Don't touch
+  `art/new-stories-2/images/` and `art/new-stories-2/status.md`. Don't touch
   `assets/`, `content/`, `src/` or the manifest.
 - Only the owner marks anything `approved`.
 - Don't commit or push. The owner commits.

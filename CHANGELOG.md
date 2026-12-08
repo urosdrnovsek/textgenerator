@@ -12,6 +12,10 @@ summarizes what shipped and what was verified; the commit messages in
   stories with animals, gnomes and magical beings, six per level, in all eight
   languages, each with a new picture. Slovene read and approved by the owner.
   Spanish "Stories" is now "Historias" so it doesn't clash with "Cuentos de hadas".
+- Fairy tales, second batch: 30 more stories with pictures (animals with true
+  quirks, such as a sloth, a hermit crab and a fennec, and magical beings such as
+  a yeti, a water man and the tooth mouse), six per level, in all eight languages.
+  Slovene read, corrected and approved by the owner.
 
 ## 0.10.0-rc.6 — 2026-09-30 (texts read as a teacher would)
 
