@@ -22,6 +22,12 @@ summarizes what shipped and what was verified; the commit messages in
   autumn, a blue tit stealing cream, Grandma Winter, the fern seed, a gnome who
   catches echoes), in all eight languages. Written story first, the picture
   drawn to the story's key moment. Slovene and pictures approved by the owner.
+- Fairy tales, fourth batch: 7 level-5 stories with pictures (a hamster moving
+  house in his cheeks, a bat whose hosts hang upside down to be polite, the fog
+  that ate the hill, giants bowling in a thunderstorm, a joey's room in the
+  pouch, an elephant in a china shop, a gnome's great voyage across a puddle),
+  in all eight languages. Prompts first, then the stories. Slovene and pictures
+  approved by the owner; all 56 texts fit on one page.
 
 ## 0.10.0-rc.6 — 2026-09-30 (texts read as a teacher would)
 
